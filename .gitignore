@@ -1,0 +1,9 @@
+.env
+.env.*
+*.log
+*.csv
+*.parquet
+*.dump
+*.sql.bak
+.vscode/
+.DS_Store
